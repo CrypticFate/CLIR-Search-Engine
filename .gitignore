@@ -1,0 +1,25 @@
+# System files
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Data Files (Too large for git)
+*.json
+*.pt
+*.csv
+!ground_truth.csv
+
+# Logs
+*.log
+*.txt
+!requirements.txt
+
+# Editor directories
+.vscode/
+.idea/
